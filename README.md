@@ -1,5 +1,10 @@
 # ORVYN
 
+<div align="center">
+<a href="https://mananmodi1487.github.io/mananmodi1487/?repo=ORVYN"><img src="https://raw.githubusercontent.com/mananmodi1487/mananmodi1487/main/assets/project-orvyn.svg" alt="ORVYN interactive 3D system map preview" width="100%" /></a>
+<p><a href="https://mananmodi1487.github.io/mananmodi1487/?repo=ORVYN"><strong>OPEN INTERACTIVE 3D SYSTEM MAP ↗</strong></a><br/><sub>Drag modules · orbit the scene · zoom · inspect source files</sub></p>
+</div>
+
 Production-ready **Next.js 16** application foundation — strict TypeScript, the App Router, a
 token-driven Tailwind CSS v4 theme, ESLint 9 flat config and a small set of reusable primitives.
 
